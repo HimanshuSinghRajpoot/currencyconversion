@@ -1,0 +1,779 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Himanshu\\Private\\CurrencyConversion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion.bll\\implemenatation\\currencyconversionbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|solutionrelative:currencyconversion.bll\\implemenatation\\currencyconversionbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion.bll\\models\\currencyconversiondo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|solutionrelative:currencyconversion.bll\\models\\currencyconversiondo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion.bll\\interface\\icurrencyconversionbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|solutionrelative:currencyconversion.bll\\interface\\icurrencyconversionbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion\\controllers\\currencyconversioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|solutionrelative:currencyconversion\\controllers\\currencyconversioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8EA916A-821D-411C-B301-DEF655FDAB55}|CurrencyConversion.DAL\\CurrencyConversion.DAL.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion.dal\\implementation\\currencyconversionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8EA916A-821D-411C-B301-DEF655FDAB55}|CurrencyConversion.DAL\\CurrencyConversion.DAL.csproj|solutionrelative:currencyconversion.dal\\implementation\\currencyconversionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion\\controllers\\currencycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|solutionrelative:currencyconversion\\controllers\\currencycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion\\models\\currencydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|solutionrelative:currencyconversion\\models\\currencydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion\\mapper\\currencymappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|solutionrelative:currencyconversion\\mapper\\currencymappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion.bll\\models\\currencydo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|solutionrelative:currencyconversion.bll\\models\\currencydo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion.bll\\implemenatation\\currencybll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|solutionrelative:currencyconversion.bll\\implemenatation\\currencybll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|solutionrelative:currencyconversion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|solutionrelative:currencyconversion\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion.bll\\mapper\\dtotodomapper\\currencymappingbllprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|solutionrelative:currencyconversion.bll\\mapper\\dtotodomapper\\currencymappingbllprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8EA916A-821D-411C-B301-DEF655FDAB55}|CurrencyConversion.DAL\\CurrencyConversion.DAL.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion.dal\\models\\referencecurrency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8EA916A-821D-411C-B301-DEF655FDAB55}|CurrencyConversion.DAL\\CurrencyConversion.DAL.csproj|solutionrelative:currencyconversion.dal\\models\\referencecurrency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8EA916A-821D-411C-B301-DEF655FDAB55}|CurrencyConversion.DAL\\CurrencyConversion.DAL.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion.dal\\interface\\icurrencyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8EA916A-821D-411C-B301-DEF655FDAB55}|CurrencyConversion.DAL\\CurrencyConversion.DAL.csproj|solutionrelative:currencyconversion.dal\\interface\\icurrencyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8EA916A-821D-411C-B301-DEF655FDAB55}|CurrencyConversion.DAL\\CurrencyConversion.DAL.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion.dal\\implementation\\currencyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8EA916A-821D-411C-B301-DEF655FDAB55}|CurrencyConversion.DAL\\CurrencyConversion.DAL.csproj|solutionrelative:currencyconversion.dal\\implementation\\currencyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion.bll\\models\\currencyconversionwritedo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|solutionrelative:currencyconversion.bll\\models\\currencyconversionwritedo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion\\models\\currencyconversionwritedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|solutionrelative:currencyconversion\\models\\currencyconversionwritedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8EA916A-821D-411C-B301-DEF655FDAB55}|CurrencyConversion.DAL\\CurrencyConversion.DAL.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion.dal\\currencyconversioncontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8EA916A-821D-411C-B301-DEF655FDAB55}|CurrencyConversion.DAL\\CurrencyConversion.DAL.csproj|solutionrelative:currencyconversion.dal\\currencyconversioncontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion\\models\\currencyconversiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|solutionrelative:currencyconversion\\models\\currencyconversiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8EA916A-821D-411C-B301-DEF655FDAB55}|CurrencyConversion.DAL\\CurrencyConversion.DAL.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion.dal\\entityconfigurations\\currencyconversionsconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8EA916A-821D-411C-B301-DEF655FDAB55}|CurrencyConversion.DAL\\CurrencyConversion.DAL.csproj|solutionrelative:currencyconversion.dal\\entityconfigurations\\currencyconversionsconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8EA916A-821D-411C-B301-DEF655FDAB55}|CurrencyConversion.DAL\\CurrencyConversion.DAL.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion.dal\\implementation\\exchangeraterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8EA916A-821D-411C-B301-DEF655FDAB55}|CurrencyConversion.DAL\\CurrencyConversion.DAL.csproj|solutionrelative:currencyconversion.dal\\implementation\\exchangeraterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion\\backgroundservices\\exchangeratebackgroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|solutionrelative:currencyconversion\\backgroundservices\\exchangeratebackgroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|solutionrelative:currencyconversion\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8EA916A-821D-411C-B301-DEF655FDAB55}|CurrencyConversion.DAL\\CurrencyConversion.DAL.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion.dal\\interface\\icurrencyconversionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8EA916A-821D-411C-B301-DEF655FDAB55}|CurrencyConversion.DAL\\CurrencyConversion.DAL.csproj|solutionrelative:currencyconversion.dal\\interface\\icurrencyconversionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion\\models\\responsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|solutionrelative:currencyconversion\\models\\responsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion.bll\\models\\exchangeratedo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|solutionrelative:currencyconversion.bll\\models\\exchangeratedo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8EA916A-821D-411C-B301-DEF655FDAB55}|CurrencyConversion.DAL\\CurrencyConversion.DAL.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion.dal\\interface\\iexchangeraterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8EA916A-821D-411C-B301-DEF655FDAB55}|CurrencyConversion.DAL\\CurrencyConversion.DAL.csproj|solutionrelative:currencyconversion.dal\\interface\\iexchangeraterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8EA916A-821D-411C-B301-DEF655FDAB55}|CurrencyConversion.DAL\\CurrencyConversion.DAL.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion.dal\\models\\exchangerate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8EA916A-821D-411C-B301-DEF655FDAB55}|CurrencyConversion.DAL\\CurrencyConversion.DAL.csproj|solutionrelative:currencyconversion.dal\\models\\exchangerate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion\\serviceagents\\client\\nationalbank\\api\\exchangerateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|solutionrelative:currencyconversion\\serviceagents\\client\\nationalbank\\api\\exchangerateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion\\serviceagents\\client\\nationalbank\\api\\iexchangerateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|solutionrelative:currencyconversion\\serviceagents\\client\\nationalbank\\api\\iexchangerateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8EA916A-821D-411C-B301-DEF655FDAB55}|CurrencyConversion.DAL\\CurrencyConversion.DAL.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion.dal\\entityconfigurations\\exchangerateconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8EA916A-821D-411C-B301-DEF655FDAB55}|CurrencyConversion.DAL\\CurrencyConversion.DAL.csproj|solutionrelative:currencyconversion.dal\\entityconfigurations\\exchangerateconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion.bll\\mapper\\nationalbankdatamapper\\referencecurrencyprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|solutionrelative:currencyconversion.bll\\mapper\\nationalbankdatamapper\\referencecurrencyprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion.bll\\models\\data\\exchangeratesdetailsdo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|solutionrelative:currencyconversion.bll\\models\\data\\exchangeratesdetailsdo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion.bll\\interface\\icurrencybll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|solutionrelative:currencyconversion.bll\\interface\\icurrencybll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion.bll\\models\\data\\dailyratesdo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|solutionrelative:currencyconversion.bll\\models\\data\\dailyratesdo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion\\mapper\\exchangerateprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|solutionrelative:currencyconversion\\mapper\\exchangerateprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion\\serviceagents\\client\\nationalbank\\models\\exchangerates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|solutionrelative:currencyconversion\\serviceagents\\client\\nationalbank\\models\\exchangerates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion.bll\\models\\data\\currencyratedo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A055429-D247-4E77-84F5-4FAB48A639C8}|CurrencyConversion.BLL\\CurrencyConversion.BLL.csproj|solutionrelative:currencyconversion.bll\\models\\data\\currencyratedo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion\\serviceagents\\client\\nationalbank\\models\\currencyrate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|solutionrelative:currencyconversion\\serviceagents\\client\\nationalbank\\models\\currencyrate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion\\serviceagents\\client\\nationalbank\\models\\dailyrates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|solutionrelative:currencyconversion\\serviceagents\\client\\nationalbank\\models\\dailyrates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion\\serviceagents\\client\\settings\\serviceagentsapisettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|solutionrelative:currencyconversion\\serviceagents\\client\\settings\\serviceagentsapisettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|c:\\himanshu\\private\\currencyconversion\\currencyconversion\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7CA77619-032D-4F96-9E70-95DE0E91F26E}|CurrencyConversion\\CurrencyConversion.csproj|solutionrelative:currencyconversion\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CurrencyConversionBLL.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Implemenatation\\CurrencyConversionBLL.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion.BLL\\Implemenatation\\CurrencyConversionBLL.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Implemenatation\\CurrencyConversionBLL.cs",
+              "RelativeToolTip": "CurrencyConversion.BLL\\Implemenatation\\CurrencyConversionBLL.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAtwCgAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T11:12:59.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CurrencyConversionDO.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Models\\CurrencyConversionDO.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion.BLL\\Models\\CurrencyConversionDO.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Models\\CurrencyConversionDO.cs",
+              "RelativeToolTip": "CurrencyConversion.BLL\\Models\\CurrencyConversionDO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T11:26:32.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CurrencyConversionRepository.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.DAL\\Implementation\\CurrencyConversionRepository.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion.DAL\\Implementation\\CurrencyConversionRepository.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.DAL\\Implementation\\CurrencyConversionRepository.cs",
+              "RelativeToolTip": "CurrencyConversion.DAL\\Implementation\\CurrencyConversionRepository.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAApwCsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T07:04:35.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ICurrencyConversionBLL.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Interface\\ICurrencyConversionBLL.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion.BLL\\Interface\\ICurrencyConversionBLL.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Interface\\ICurrencyConversionBLL.cs",
+              "RelativeToolTip": "CurrencyConversion.BLL\\Interface\\ICurrencyConversionBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T13:35:11.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CurrencyConversionController.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\Controllers\\CurrencyConversionController.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion\\Controllers\\CurrencyConversionController.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\Controllers\\CurrencyConversionController.cs",
+              "RelativeToolTip": "CurrencyConversion\\Controllers\\CurrencyConversionController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCgAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T13:25:56.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CurrencyDO.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Models\\CurrencyDO.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion.BLL\\Models\\CurrencyDO.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Models\\CurrencyDO.cs",
+              "RelativeToolTip": "CurrencyConversion.BLL\\Models\\CurrencyDO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T06:44:49.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CurrencyMappingProfile.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\Mapper\\CurrencyMappingProfile.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion\\Mapper\\CurrencyMappingProfile.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\Mapper\\CurrencyMappingProfile.cs",
+              "RelativeToolTip": "CurrencyConversion\\Mapper\\CurrencyMappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T13:33:29.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CurrencyController.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\Controllers\\CurrencyController.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion\\Controllers\\CurrencyController.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\Controllers\\CurrencyController.cs",
+              "RelativeToolTip": "CurrencyConversion\\Controllers\\CurrencyController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T04:56:32.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\Program.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion\\Program.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\Program.cs",
+              "RelativeToolTip": "CurrencyConversion\\Program.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAADoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T05:01:43.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ReferenceCurrency.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.DAL\\Models\\ReferenceCurrency.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion.DAL\\Models\\ReferenceCurrency.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.DAL\\Models\\ReferenceCurrency.cs",
+              "RelativeToolTip": "CurrencyConversion.DAL\\Models\\ReferenceCurrency.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T07:05:06.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CurrencyDTO.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\Models\\CurrencyDTO.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion\\Models\\CurrencyDTO.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\Models\\CurrencyDTO.cs",
+              "RelativeToolTip": "CurrencyConversion\\Models\\CurrencyDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T14:22:59.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CurrencyMappingBLLProfile.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Mapper\\DtoToDOMapper\\CurrencyMappingBLLProfile.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion.BLL\\Mapper\\DtoToDOMapper\\CurrencyMappingBLLProfile.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Mapper\\DtoToDOMapper\\CurrencyMappingBLLProfile.cs",
+              "RelativeToolTip": "CurrencyConversion.BLL\\Mapper\\DtoToDOMapper\\CurrencyMappingBLLProfile.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAApwA8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T07:54:10.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "CurrencyConversion\\Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T14:18:55.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CurrencyBLL.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Implemenatation\\CurrencyBLL.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion.BLL\\Implemenatation\\CurrencyBLL.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Implemenatation\\CurrencyBLL.cs",
+              "RelativeToolTip": "CurrencyConversion.BLL\\Implemenatation\\CurrencyBLL.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAlwCEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T04:56:59.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ICurrencyRepository.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.DAL\\Interface\\ICurrencyRepository.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion.DAL\\Interface\\ICurrencyRepository.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.DAL\\Interface\\ICurrencyRepository.cs",
+              "RelativeToolTip": "CurrencyConversion.DAL\\Interface\\ICurrencyRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T07:09:37.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CurrencyRepository.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.DAL\\Implementation\\CurrencyRepository.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion.DAL\\Implementation\\CurrencyRepository.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.DAL\\Implementation\\CurrencyRepository.cs",
+              "RelativeToolTip": "CurrencyConversion.DAL\\Implementation\\CurrencyRepository.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAUwAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T07:03:57.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CurrencyConversionWriteDO.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Models\\CurrencyConversionWriteDO.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion.BLL\\Models\\CurrencyConversionWriteDO.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Models\\CurrencyConversionWriteDO.cs",
+              "RelativeToolTip": "CurrencyConversion.BLL\\Models\\CurrencyConversionWriteDO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T13:32:59.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CurrencyConversionWriteDTO.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\Models\\CurrencyConversionWriteDTO.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion\\Models\\CurrencyConversionWriteDTO.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\Models\\CurrencyConversionWriteDTO.cs",
+              "RelativeToolTip": "CurrencyConversion\\Models\\CurrencyConversionWriteDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T13:27:51.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CurrencyConversionContext.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.DAL\\CurrencyConversionContext.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion.DAL\\CurrencyConversionContext.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.DAL\\CurrencyConversionContext.cs",
+              "RelativeToolTip": "CurrencyConversion.DAL\\CurrencyConversionContext.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAASwBAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T10:08:54.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CurrencyConversionDTO.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\Models\\CurrencyConversionDTO.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion\\Models\\CurrencyConversionDTO.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\Models\\CurrencyConversionDTO.cs",
+              "RelativeToolTip": "CurrencyConversion\\Models\\CurrencyConversionDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T11:26:54.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CurrencyConversionsConfiguration.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.DAL\\EntityConfigurations\\CurrencyConversionsConfiguration.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion.DAL\\EntityConfigurations\\CurrencyConversionsConfiguration.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.DAL\\EntityConfigurations\\CurrencyConversionsConfiguration.cs",
+              "RelativeToolTip": "CurrencyConversion.DAL\\EntityConfigurations\\CurrencyConversionsConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T13:55:52.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ExchangeRateRepository.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.DAL\\Implementation\\ExchangeRateRepository.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion.DAL\\Implementation\\ExchangeRateRepository.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.DAL\\Implementation\\ExchangeRateRepository.cs",
+              "RelativeToolTip": "CurrencyConversion.DAL\\Implementation\\ExchangeRateRepository.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAcwC8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T04:57:04.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ExchangeRateBackgroundService.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\BackgroundServices\\ExchangeRateBackgroundService.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion\\BackgroundServices\\ExchangeRateBackgroundService.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\BackgroundServices\\ExchangeRateBackgroundService.cs",
+              "RelativeToolTip": "CurrencyConversion\\BackgroundServices\\ExchangeRateBackgroundService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T10:22:59.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "BaseController.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\Controllers\\BaseController.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion\\Controllers\\BaseController.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\Controllers\\BaseController.cs",
+              "RelativeToolTip": "CurrencyConversion\\Controllers\\BaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T13:29:53.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ICurrencyConversionRepository.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.DAL\\Interface\\ICurrencyConversionRepository.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion.DAL\\Interface\\ICurrencyConversionRepository.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.DAL\\Interface\\ICurrencyConversionRepository.cs",
+              "RelativeToolTip": "CurrencyConversion.DAL\\Interface\\ICurrencyConversionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T11:12:03.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ResponseModel.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\Models\\ResponseModel.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion\\Models\\ResponseModel.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\Models\\ResponseModel.cs",
+              "RelativeToolTip": "CurrencyConversion\\Models\\ResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T13:30:15.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ExchangeRateDO.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Models\\ExchangeRateDO.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion.BLL\\Models\\ExchangeRateDO.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Models\\ExchangeRateDO.cs",
+              "RelativeToolTip": "CurrencyConversion.BLL\\Models\\ExchangeRateDO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T06:43:07.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IExchangeRateRepository.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.DAL\\Interface\\IExchangeRateRepository.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion.DAL\\Interface\\IExchangeRateRepository.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.DAL\\Interface\\IExchangeRateRepository.cs",
+              "RelativeToolTip": "CurrencyConversion.DAL\\Interface\\IExchangeRateRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T07:51:58.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ExchangeRate.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.DAL\\Models\\ExchangeRate.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion.DAL\\Models\\ExchangeRate.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.DAL\\Models\\ExchangeRate.cs",
+              "RelativeToolTip": "CurrencyConversion.DAL\\Models\\ExchangeRate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T04:58:40.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ExchangeRateService.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\ServiceAgents\\Client\\NationalBank\\Api\\ExchangeRateService.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion\\ServiceAgents\\Client\\NationalBank\\Api\\ExchangeRateService.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\ServiceAgents\\Client\\NationalBank\\Api\\ExchangeRateService.cs",
+              "RelativeToolTip": "CurrencyConversion\\ServiceAgents\\Client\\NationalBank\\Api\\ExchangeRateService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T05:05:24.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IExchangeRateService.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\ServiceAgents\\Client\\NationalBank\\Api\\IExchangeRateService.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion\\ServiceAgents\\Client\\NationalBank\\Api\\IExchangeRateService.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\ServiceAgents\\Client\\NationalBank\\Api\\IExchangeRateService.cs",
+              "RelativeToolTip": "CurrencyConversion\\ServiceAgents\\Client\\NationalBank\\Api\\IExchangeRateService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T05:04:39.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ExchangeRateConfiguration.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.DAL\\EntityConfigurations\\ExchangeRateConfiguration.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion.DAL\\EntityConfigurations\\ExchangeRateConfiguration.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.DAL\\EntityConfigurations\\ExchangeRateConfiguration.cs",
+              "RelativeToolTip": "CurrencyConversion.DAL\\EntityConfigurations\\ExchangeRateConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T04:58:34.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ExchangeRatesDetailsDO.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Models\\Data\\ExchangeRatesDetailsDO.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion.BLL\\Models\\Data\\ExchangeRatesDetailsDO.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Models\\Data\\ExchangeRatesDetailsDO.cs",
+              "RelativeToolTip": "CurrencyConversion.BLL\\Models\\Data\\ExchangeRatesDetailsDO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T06:46:42.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ReferenceCurrencyProfile.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Mapper\\NationalBankDataMapper\\ReferenceCurrencyProfile.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion.BLL\\Mapper\\NationalBankDataMapper\\ReferenceCurrencyProfile.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Mapper\\NationalBankDataMapper\\ReferenceCurrencyProfile.cs",
+              "RelativeToolTip": "CurrencyConversion.BLL\\Mapper\\NationalBankDataMapper\\ReferenceCurrencyProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T09:44:20.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ICurrencyBLL.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Interface\\ICurrencyBLL.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion.BLL\\Interface\\ICurrencyBLL.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Interface\\ICurrencyBLL.cs",
+              "RelativeToolTip": "CurrencyConversion.BLL\\Interface\\ICurrencyBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T06:55:28.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "DailyRatesDO.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Models\\Data\\DailyRatesDO.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion.BLL\\Models\\Data\\DailyRatesDO.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Models\\Data\\DailyRatesDO.cs",
+              "RelativeToolTip": "CurrencyConversion.BLL\\Models\\Data\\DailyRatesDO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T06:47:01.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ExchangeRateProfile.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\Mapper\\ExchangeRateProfile.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion\\Mapper\\ExchangeRateProfile.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\Mapper\\ExchangeRateProfile.cs",
+              "RelativeToolTip": "CurrencyConversion\\Mapper\\ExchangeRateProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T06:41:19.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ExchangeRates.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\ServiceAgents\\Client\\NationalBank\\Models\\ExchangeRates.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion\\ServiceAgents\\Client\\NationalBank\\Models\\ExchangeRates.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\ServiceAgents\\Client\\NationalBank\\Models\\ExchangeRates.cs",
+              "RelativeToolTip": "CurrencyConversion\\ServiceAgents\\Client\\NationalBank\\Models\\ExchangeRates.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAawBAAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T04:59:52.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CurrencyRateDO.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Models\\Data\\CurrencyRateDO.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion.BLL\\Models\\Data\\CurrencyRateDO.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion.BLL\\Models\\Data\\CurrencyRateDO.cs",
+              "RelativeToolTip": "CurrencyConversion.BLL\\Models\\Data\\CurrencyRateDO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T06:47:09.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ServiceAgentsApiSettings.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\ServiceAgents\\Client\\Settings\\ServiceAgentsApiSettings.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion\\ServiceAgents\\Client\\Settings\\ServiceAgentsApiSettings.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\ServiceAgents\\Client\\Settings\\ServiceAgentsApiSettings.cs",
+              "RelativeToolTip": "CurrencyConversion\\ServiceAgents\\Client\\Settings\\ServiceAgentsApiSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T05:10:14.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "DailyRates.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\ServiceAgents\\Client\\NationalBank\\Models\\DailyRates.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion\\ServiceAgents\\Client\\NationalBank\\Models\\DailyRates.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\ServiceAgents\\Client\\NationalBank\\Models\\DailyRates.cs",
+              "RelativeToolTip": "CurrencyConversion\\ServiceAgents\\Client\\NationalBank\\Models\\DailyRates.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T04:59:51.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CurrencyRate.cs",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\ServiceAgents\\Client\\NationalBank\\Models\\CurrencyRate.cs",
+              "RelativeDocumentMoniker": "CurrencyConversion\\ServiceAgents\\Client\\NationalBank\\Models\\CurrencyRate.cs",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\ServiceAgents\\Client\\NationalBank\\Models\\CurrencyRate.cs",
+              "RelativeToolTip": "CurrencyConversion\\ServiceAgents\\Client\\NationalBank\\Models\\CurrencyRate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T04:59:49.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\appsettings.json",
+              "RelativeDocumentMoniker": "CurrencyConversion\\appsettings.json",
+              "ToolTip": "C:\\Himanshu\\Private\\CurrencyConversion\\CurrencyConversion\\appsettings.json",
+              "RelativeToolTip": "CurrencyConversion\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-07T05:01:57.837Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

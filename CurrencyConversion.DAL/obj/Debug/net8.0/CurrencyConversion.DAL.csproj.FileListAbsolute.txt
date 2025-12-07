@@ -1,0 +1,12 @@
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.DAL\bin\Debug\net8.0\CurrencyConversion.DAL.deps.json
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.DAL\bin\Debug\net8.0\CurrencyConversion.DAL.dll
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.DAL\bin\Debug\net8.0\CurrencyConversion.DAL.pdb
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.DAL\obj\Debug\net8.0\CurrencyConversion.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.DAL\obj\Debug\net8.0\CurrencyConversion.DAL.AssemblyInfoInputs.cache
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.DAL\obj\Debug\net8.0\CurrencyConversion.DAL.AssemblyInfo.cs
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.DAL\obj\Debug\net8.0\CurrencyConversion.DAL.csproj.CoreCompileInputs.cache
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.DAL\obj\Debug\net8.0\CurrencyConversion.DAL.dll
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.DAL\obj\Debug\net8.0\refint\CurrencyConversion.DAL.dll
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.DAL\obj\Debug\net8.0\CurrencyConversion.DAL.pdb
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.DAL\obj\Debug\net8.0\ref\CurrencyConversion.DAL.dll
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.DAL\obj\Debug\net8.0\CurrencyConversion.DAL.csproj.AssemblyReference.cache

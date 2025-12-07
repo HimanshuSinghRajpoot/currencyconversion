@@ -1,0 +1,15 @@
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.BLL\bin\Debug\net8.0\CurrencyConversion.BLL.deps.json
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.BLL\bin\Debug\net8.0\CurrencyConversion.BLL.dll
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.BLL\bin\Debug\net8.0\CurrencyConversion.BLL.pdb
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.BLL\bin\Debug\net8.0\CurrencyConversion.DAL.dll
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.BLL\bin\Debug\net8.0\CurrencyConversion.DAL.pdb
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.BLL\obj\Debug\net8.0\CurrencyConversion.BLL.csproj.AssemblyReference.cache
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.BLL\obj\Debug\net8.0\CurrencyConversion.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.BLL\obj\Debug\net8.0\CurrencyConversion.BLL.AssemblyInfoInputs.cache
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.BLL\obj\Debug\net8.0\CurrencyConversion.BLL.AssemblyInfo.cs
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.BLL\obj\Debug\net8.0\CurrencyConversion.BLL.csproj.CoreCompileInputs.cache
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.BLL\obj\Debug\net8.0\Currency.0F6F00CF.Up2Date
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.BLL\obj\Debug\net8.0\CurrencyConversion.BLL.dll
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.BLL\obj\Debug\net8.0\refint\CurrencyConversion.BLL.dll
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.BLL\obj\Debug\net8.0\CurrencyConversion.BLL.pdb
+C:\Himanshu\Private\CurrencyConversion\CurrencyConversion.BLL\obj\Debug\net8.0\ref\CurrencyConversion.BLL.dll

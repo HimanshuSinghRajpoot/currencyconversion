@@ -1,0 +1,1 @@
+1. Databasescript file contains all the necessary scripts for table creation.
